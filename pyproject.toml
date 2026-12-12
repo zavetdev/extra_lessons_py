@@ -1,0 +1,10 @@
+[project]
+name = "extra-lessons-py"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "“John", email = "“john@email.com”" }
+]
+requires-python = ">=3.14"
+dependencies = []
